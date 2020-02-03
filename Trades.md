@@ -21,7 +21,7 @@ All trades will be approved unless they are on the Illegal Trade list or an owne
 If any owner at any time calls for a Collusion Investigation the following process will take place.
 
 * Todd, Jeff, Mikey (with input from the league) will need to vote on whether this trade was made with collusion in mind.
-  * Collusion can be defined as one owner purposely making their team worse to better a another team.
+  * Collusion can be defined as one owner purposely making their team worse to better another team.
     * If collusion is found the Trade will be reverse and the teams at play will be removed from the league.
     * If collusion is not found the Trade will continue to be processed.
 * If Todd, Jeff, Mikey are one of the owners accusing another of Collusion then the other two commissioners will need to come to a consensus following the same rules above.
