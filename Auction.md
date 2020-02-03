@@ -1,6 +1,6 @@
-MLB Auction
+## # MLB Auction
 
-Overview
+### Overview
 * Players are named and then auction one by one until all teams are “out”
 * Teams cannot exceed the 100-dollar limit
 * Teams must end the MLB Auction with at least 22 rostered players with contracts
@@ -9,21 +9,21 @@ Overview
 
 ***
 
-How do I win a player at auction?
+### How do I win a player at auction?
 * Teams will bid the amount of years and the amount of money they want the player for.
 * The Winning team is determined by who gives the most money to that player regardless of the years.
 * A team that is currently losing a bid can match the dollar amount and increase the years. Doing this would put you in the lead of that player (Example 1 below)
 
 ***
 
-When does the Auction End?
+### When does the Auction End?
 * A team is considered “out” of the auction and can no longer draft when 1 of the following are met
 * They deem themselves done auctioning when its their time to call a player
 * They have both their MLB and AA Rosters completely full
 
 ***
 
-AA Snake Draft
+## AA Snake Draft
 * Players are drafted via a Snake Draft after the MLB auction is completed
 * Draft order is based on prior year standings (Worst to First)
 * Any Player/Person is eligible to be drafted into AA
@@ -31,7 +31,7 @@ AA Snake Draft
 
 ***
 
-AAA Auction
+## AAA Auction
 * Players are drafted via Snake Draft after the AA draft is completed
 * Draft order is based on a random card draw
 * Any Player/Person is eligible to be drafted into AAA
