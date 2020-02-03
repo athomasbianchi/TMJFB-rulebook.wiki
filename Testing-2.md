@@ -1,1 +1,0 @@
-Will i ever win this league? Or at least compete? Time to pull out the 15 year plan
