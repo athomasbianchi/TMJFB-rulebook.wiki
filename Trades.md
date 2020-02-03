@@ -1,4 +1,4 @@
-All trades will be approved unless they are on the Illegal Trade list or an owner calls for a collusion investigation
+All trades will be approved unless they are on the Illegal Trade list or an owner calls for a collusion investigation.
 
 ### Legal Trades
 * You can trade a player for Draft Pick
@@ -18,6 +18,13 @@ All trades will be approved unless they are on the Illegal Trade list or an owne
 * You cannot trade a player for cash
 
 ### Collusion Investigation
+If any owner at any time calls for a Collusion Investigation the following process will take place.
+
 * Todd, Jeff, Mikey (with input from the league) will need to vote on whether this trade was made with collusion in mind.
-  * If collusion is found the Trade will be reverse and the teams at play will be removed from the league.
-  * If collusion is not found the Trade will continue to be processed.
+  * Collusion can be defined as one owner purposely making their team worse to better a another team.
+    * If collusion is found the Trade will be reverse and the teams at play will be removed from the league.
+    * If collusion is not found the Trade will continue to be processed.
+* If Todd, Jeff, Mikey are one of the owners accusing another of Collusion then the other two commissioners will need to come to a consensus following the same rules above.
+  * If a consensus cannot be reached between the remaining owners to league will vote. Over 50% vote will remove the owner accused and reverse the trade.
+
+
