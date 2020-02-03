@@ -1,4 +1,4 @@
-## # MLB Auction
+## MLB Auction
 
 ### Overview
 * Players are named and then auction one by one until all teams are “out”
