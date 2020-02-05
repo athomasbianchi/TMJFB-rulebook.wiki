@@ -13,7 +13,9 @@
 ### How do I win a player at auction?
 * Teams will bid the amount of years and the amount of money they want the player for.
 * The Winning team is determined by who gives the most money to that player regardless of the years.
-* A team that is currently losing a bid can match the dollar amount and increase the years. Doing this would put you in the lead of that player (Example 1 below)
+* A team that is currently losing a bid can match the dollar amount and increase the years. Doing this would put you in the lead of that player.
+
+Example: Raiders bid 1 year 15. Springfield can bid 2 years 15 and win the bid.
 
 ***
 
