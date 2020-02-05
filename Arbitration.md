@@ -41,3 +41,27 @@ Mookie Betts - Drafted in 2015 to AA and called up that same year.
 Year  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021
 ------|------|------|------|------|------|------|-----
 Options | 3 | 2 | 1 | Arb 1 | Arb 2 | Arb 3 | FA
+
+
+Arbitration 1 Example
+Mookie Betts – Arb 1 season (Owned by Springfield)
+Team |	Bid |
+-----|------|
+The Cheating Raiders | 5 |
+RynoWorld | 12 |
+Structure Fire | 13 |
+Midtown Jags | 0 |
+Bayou Shooters | 4 |
+Nit Tide | 10 |
+Dip City Thunder | 18 |
+Orlando Renegades | 15 |
+Youngbucks | 1 |
+Country Strong | 16.5 |
+West Coast Spartans | 14 |
+
+The final bids are in for Mookie Betts. The highest bid ($18) will be presented to the Springfield Zephyrs. The team who made the bid will be unknown to Springfield. Here are the choices.
+
+Mookie Betts Value: $18.00 * %40 for being Arb 1 = $7.20
+* Situation A: Springfield keeps Mookie Betts for $7.20 and Betts will become eligible for Arb2 next season
+* Situation B: Springfield doesn’t keep Mookie Betts and Dip City gets Betts for 3 Years 18 Dollars.
+
