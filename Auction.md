@@ -21,8 +21,8 @@
 
 ### When does the Auction End?
 * A team is considered “out” of the auction and can no longer draft when 1 of the following are met
-* They deem themselves done auctioning when its their time to call a player
-* They have both their MLB and AA Rosters completely full
+  * They deem themselves done auctioning when its their time to call a player
+  * They have both their MLB and AA Rosters completely full
 
 ***
 
