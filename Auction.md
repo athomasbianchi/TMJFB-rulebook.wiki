@@ -39,4 +39,4 @@
 * Draft order is based on a random card draw
 * Any Player/Person is eligible to be drafted into AAA
 * AAA players drafted automatically clear waivers
-* AAA players drafted come with a 1 year 1 Dollar contract with an Option (1 year 4 Dollars)
+* AAA players drafted come with a 1 year 0 Dollar contract with an Option year (1 year 4 Dollars)
