@@ -1,0 +1,26 @@
+### Who is eligible for arbitration
+* Any AA player who has used all 3 of their player option years
+  * A player option year is used when one of the follow occurs (Only 1 can be used per year)
+    * Player is used as a DL call up
+    * Player is given a contract
+  * Any player who was previously arbitration eligible who was not claimed by another team
+    * Players are eligible for arbitration for 3 years until they are a FA
+
+### Am I forced to go to Arbitration?
+* Players can be Cut prior to going to arbitration
+* Players who are auctioned must end with a contract and cannot be cut until the end of the year.
+
+What happens if my player is arbitration eligible
+* All arbitration eligible players will take place in a silent auction. 
+* Teams will bid on players 1 by 1 until all arbitration eligible players are signed
+
+### How does the silent auction work?
+* All teams will silently bid on one player
+* The highest dollar amount that was bid will be presented to the owner of the player
+* The owner of the player will then decide whether the keep the player or let them go to whichever owner bid the highest amount.
+
+### How much would an owner pay to keep their player?
+* The value of the player is based on the amount of years the player has been arbitration eligible. 
+  * First Year Arb Eligible: Player would be paid 40% of the highest bid
+  * Second Year Arb Eligible: Player would be paid 60% of the highest bid
+  * Third Year Arb Eligible: Player would be paid 80% of the highest bid
