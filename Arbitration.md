@@ -42,8 +42,9 @@ Year  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021
 ------|------|------|------|------|------|------|-----
 Options | 3 | 2 | 1 | Arb 1 | Arb 2 | Arb 3 | FA
 
+***
 
-Arbitration 1 Example
+### Arbitration 1 Example
 Mookie Betts – Arb 1 season (Owned by Springfield)
 
 Team |	Bid 
