@@ -34,7 +34,7 @@
 
 ***
 
-## AAA Auction
+## AAA Snake Draft
 * Players are drafted via Snake Draft after the AA draft is completed
 * Draft order is based on a random card draw
 * Any Player/Person is eligible to be drafted into AAA
