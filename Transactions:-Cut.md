@@ -3,11 +3,11 @@
 * Cut players will go immediately into the FA pool and can be signed by any team. 
 
 ### Exceptions 
-Players who are cut with a @ symbol who havent started the arbitration process can come off the books after the current season is over
-Cut Players with the # symbol can come off the books after the current season is over
+* Players who are cut with a @ symbol who havent started the arbitration process can come off the books after the current season is over
+* Cut Players with the # symbol can come off the books after the current season is over
 
 ### The Nick Adenhart Rule
-Players who die at any point will be paid until the next offseason and then will come off the books regardless of the their contracts.
+* Players who die at any point will be paid until the next offseason and then will come off the books regardless of the their contracts.
 
 ## Current Honored members of the Nick Adenhart Rule
 ![](https://www.ocregister.com/wp-content/uploads/migration/kpi/kpim79-b78541049z120090820144526000g0kj8odg2lg.jpg?w=620)
