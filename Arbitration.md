@@ -67,6 +67,8 @@ Mookie Betts Value: $18.00 * %40 for being Arb 1 = $7.20
 * Situation A: Springfield keeps Mookie Betts for $7.20 and Betts will become eligible for Arb2 next season
 * Situation B: Springfield doesn’t keep Mookie Betts and Dip City gets Betts for 3 Years 18 Dollars.
 
+***
+
 ### Arbitration 2 Example
 Mookie Betts – Arb 2 season (Owned by Springfield) - Using the same bid data above
 
