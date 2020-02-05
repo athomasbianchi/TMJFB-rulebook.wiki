@@ -1,7 +1,7 @@
 ## MLB Auction
 
 ### Overview
-* Players are named and then auctioned one by one until all teams are “out”
+* Players are named and then auctioned one by one until all teams are “out” of positions
 * Teams cannot exceed the 100-dollar limit
 * Teams must end the MLB Auction with at least 22 rostered players with contracts
 * Teams can go over the 22 MLB spots and place players in their AA (If spots are available)
