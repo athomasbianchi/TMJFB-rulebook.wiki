@@ -45,19 +45,20 @@ Options | 3 | 2 | 1 | Arb 1 | Arb 2 | Arb 3 | FA
 
 Arbitration 1 Example
 Mookie Betts – Arb 1 season (Owned by Springfield)
-Team |	Bid |
------|------|
-The Cheating Raiders | 5 |
-RynoWorld | 12 |
-Structure Fire | 13 |
-Midtown Jags | 0 |
-Bayou Shooters | 4 |
-Nit Tide | 10 |
-Dip City Thunder | 18 |
-Orlando Renegades | 15 |
-Youngbucks | 1 |
-Country Strong | 16.5 |
-West Coast Spartans | 14 |
+
+Team |	Bid 
+-----|-----
+The Cheating Raiders | 5 
+RynoWorld | 12 
+Structure Fire | 13 
+Midtown Jags | 0 
+Bayou Shooters | 4 
+Nit Tide | 10 
+Dip City Thunder | 18 
+Orlando Renegades | 15 
+Youngbucks | 1 
+Country Strong | 16.5 
+West Coast Spartans | 14 
 
 The final bids are in for Mookie Betts. The highest bid ($18) will be presented to the Springfield Zephyrs. The team who made the bid will be unknown to Springfield. Here are the choices.
 
