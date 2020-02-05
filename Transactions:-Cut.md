@@ -2,11 +2,11 @@
 * Players who are cut from your team will require you to pay for the remainder of the players contract.
 * Cut players will go immediately into the FA pool and can be signed by any team. 
 
-###Exceptions 
+### Exceptions 
 Players who are cut with a @ symbol who havent started the arbitration process can come off the books after the current season is over
 Cut Players with the # symbol can come off the books after the current season is over
 
-###The Nick Adenhart Rule
+### The Nick Adenhart Rule
 Players who die at any point will be paid until the next offseason and then will come off the books regardless of the their contracts.
 
 Current Honored members of the Nick Adenhart Rule
