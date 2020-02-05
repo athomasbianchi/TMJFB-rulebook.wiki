@@ -10,7 +10,6 @@
 
 ### Am I forced to go to Arbitration?
 * Players can be Cut prior to going to arbitration
-* Players who are auctioned must end with a contract and cannot be cut until the end of the year.
 
 ***
 
