@@ -6,6 +6,7 @@
 * Teams must end the MLB Auction with at least 22 rostered players with contracts
 * Teams can go over the 22 MLB spots and place players in their AA (If spots are available)
 * Teams can NOT auction players into AAA
+* The minimum bid is 1 year 1 dollar
 
 ***
 
