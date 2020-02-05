@@ -35,6 +35,8 @@ All returning DL players must be returned before the next scoring period.
 ### Double DL
 When a player who is being used as a DL call up is then put on the DL themselves. The owner can place the DL call up onto the DL and use another player from AAA or AA following the same rules as above.
 
+***
+
 ### DL Swaps
 
 A DL swap occurs when an owner is currently using someone on the DL an wants to change the called up player.
