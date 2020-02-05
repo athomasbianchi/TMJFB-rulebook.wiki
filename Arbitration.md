@@ -10,7 +10,7 @@
 * Players can be Cut prior to going to arbitration
 * Players who are auctioned must end with a contract and cannot be cut until the end of the year.
 
-What happens if my player is arbitration eligible
+### What happens if my player is arbitration eligible
 * All arbitration eligible players will take place in a silent auction. 
 * Teams will bid on players 1 by 1 until all arbitration eligible players are signed
 
