@@ -77,3 +77,5 @@ Mookie Betts Value: $18.00 * %60 for being Arb 2 = $10.8
 * Situation B: Springfield doesn’t keep Mookie Betts and Dip City gets Betts for 2 Years 18 Dollars.
 
 
+![FA Example](https://media3.giphy.com/media/3obcQm5MH02RNiEMic/giphy.gif)
+
