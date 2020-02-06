@@ -1,0 +1,55 @@
+### General
+The TJMFB league is a head to head points league with daily roster changes
+
+### Teams / Divisions
+* There are 12 proud teams to be part this great league.
+  * There are 2 divisions with 6 teams each.
+    * The divisions have no merit outside bragging rights
+
+
+National League
+
+Team Name   | Owner | Commish | Doc Champion | Rules Champion
+------------|--------|--------|--------------|----------
+The Cheating Raiders | Todd Waltz | X | X | X
+RynoWorld | Ryan McGovern | | | |
+Bayou Shooters | Michael Driscoll | | | |
+Structure Fire | Sean Payeur | | | |
+Detroit Nittney Tide | Jon Fleszar | | | |
+Midtown Jaguars | Vinnie Lizzio | | | |
+
+American League
+
+Team Name   | Owner | Commish | Doc Champion | Rules Champion
+------------|--------|--------|--------------|----------
+Orlando Renegades | Jeff Waltz | X | | |
+Springfield Zephyrs | Mikey Stevens | X | | |
+Country Strong | Mike Weist | | X | X |
+YoungBucks | Albert Bianchi | | | X |
+West Coast Spartans | Chad McGovern | | | |
+
+* Commish
+  * Enforcers of the rules
+  * Always does what is best for the league no matter what
+  * Organizes the draft dates and agenda's
+  * Scheduler makers
+* Doc Champion
+  * Owners of the Doc, can openly make changes as they see fit to better the league
+* Rules Champion
+  * Overseers of the writing / reviewing of the TJMFB league rulebook.
+
+
+
+### Scoring
+
+Offense
+
+Name   | Single | Double | Triple | Dinger | R | RBI | SB | BB | HBP
+-------|--------|--------|--------|--------|---|-----|----|----|-----
+Points | 1 | 2 | 3 | 4 | 1 | 1 | 2 | 1 | 1 
+
+Pitching
+
+Name   | Inn | K | W | S | ER | H | BB | HBP | CG 
+-------|--------|--------|--------|--------|---|-----|----|----|-----
+Points | 2 | 1 | 10 | 10 | -1 | -.5 | -.5 | -.5 | 5 
