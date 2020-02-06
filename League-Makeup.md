@@ -16,7 +16,7 @@ The Cheating Raiders | Todd Waltz | X | X | X
 RynoWorld | Ryan McGovern | | | |
 Bayou Shooters | Michael Driscoll | | | |
 Structure Fire | Sean Payeur | | | |
-Detroit Nittney Tide | Jon Fleszar | | | |
+Detroit Nittany Tide | Jon Fleszar | | | |
 Midtown Jaguars | Vinnie Lizzio | | | |
 
 **American League**
