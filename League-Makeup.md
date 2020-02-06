@@ -8,7 +8,7 @@ The TJMFB league is a head to head points league with daily roster changes
   * There are 2 divisions with 6 teams each.
     * The divisions have no merit outside bragging rights
 
-National League
+**National League**
 
 Team Name   | Owner | Commish | Doc Champion | Rules Champion
 ------------|--------|--------|--------------|----------
@@ -19,7 +19,7 @@ Structure Fire | Sean Payeur | | | |
 Detroit Nittney Tide | Jon Fleszar | | | |
 Midtown Jaguars | Vinnie Lizzio | | | |
 
-American League
+**American League**
 
 Team Name   | Owner | Commish | Doc Champion | Rules Champion
 ------------|--------|--------|--------------|----------
