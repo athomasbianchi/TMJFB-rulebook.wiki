@@ -57,8 +57,21 @@ Points | 2 | 1 | 10 | 10 | -1 | -.5 | -.5 | -.5 | 5
 
 ***
 
-### Cap Space / Fees / Payment
+### Cap Space / Fees
 
 * Each team will be given 100 dollars of cap space
   * In no circumstances can a team go over 100 dollars
 * Transactions fees will all be 1 dollar (find more in transactions sections)
+
+***
+
+### Payout
+Winners   | Total % of Pot
+----------|--------------
+Champion | % 37.50 
+Runner Up | % 20.84 
+SemiFinals | % 12.50
+SemiFinals | % 12.50
+NIT Winner | % 8.33
+Points Leader | % 8.33
+Total | % 100 
