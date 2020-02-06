@@ -41,6 +41,15 @@ West Coast Spartans | Chad McGovern | | | |
 
 ***
 
+### Schedule
+
+* Each team will play one another 2 times a year
+  * 22 Week Regular Season
+  * 1 Week for Semi Finals
+  * 1 Week for Championship 
+
+***
+
 ### Scoring
 
 Offense
