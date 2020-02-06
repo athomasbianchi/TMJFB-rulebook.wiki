@@ -7,6 +7,7 @@
 * Players with an @ symbol who are in their first 3 years pre-arb years can freely move to AAA
   * Once arb 1 starts you can no longer freely waive @ players
 * Players with a # symbol are able to freely be waived at anytime.
+* AAA players acquired via trade are not required to be re-waived. They can be placed directly into AAA.
 
 ### Waiver Claiming
 * If a player is put on waivers, there will be a designated person to contact for any waiver claims that you want to make.
