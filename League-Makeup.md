@@ -1,11 +1,12 @@
 ### General
 The TJMFB league is a head to head points league with daily roster changes
 
+***
+
 ### Teams / Divisions
 * There are 12 proud teams to be part this great league.
   * There are 2 divisions with 6 teams each.
     * The divisions have no merit outside bragging rights
-
 
 National League
 
@@ -38,7 +39,7 @@ West Coast Spartans | Chad McGovern | | | |
 * Rules Champion
   * Overseers of the writing / reviewing of the TJMFB league rulebook.
 
-
+***
 
 ### Scoring
 
@@ -53,3 +54,11 @@ Pitching
 Name   | Inn | K | W | S | ER | H | BB | HBP | CG 
 -------|--------|--------|--------|--------|---|-----|----|----|-----
 Points | 2 | 1 | 10 | 10 | -1 | -.5 | -.5 | -.5 | 5 
+
+***
+
+### Cap Space / Fees / Payment
+
+* Each team will be given 100 dollars of cap space
+  * In no circumstances can a team go over 100 dollars
+* Transactions fees will all be 1 dollar (find more in transactions sections)
