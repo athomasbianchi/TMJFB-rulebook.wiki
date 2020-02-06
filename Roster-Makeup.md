@@ -1,3 +1,4 @@
+
 ### Roster Size
 * MLB - 22
 * AAA - 8
@@ -29,9 +30,24 @@ We accept ESPN’s eligibility rules even if it does not accurately reflect a pl
 * Pitching appearances last season: 5 starts / 8 relief
 * Pitching appearances during current season: 3 starts / 5 relief
 
+**RP Rules**
+* A player with SP/RP eligibility can not be placed in the SP roster spot if they are not scheduled to start
+  * SP who come in for emergency relief appearances cannot accrue fantasy points
+
+
+***
+
+### Substitutions / Start Limits
+
+* Teams are allowed to do daily subs on the MLB Roster for both hitters and pitchers
+* There is an 8 Start Maximum per week
+  * On long weeks or short weeks (All Star Week or Opening week), The amount of starts are declared by the commissioners.
+
 ***
 
 ### When do rosters lock?
+
+I thought this was after the first game starts but is that true? Is it after that players first game start?
 
 ***
 
