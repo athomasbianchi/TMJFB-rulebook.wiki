@@ -6,6 +6,7 @@ All trades will be approved unless they are on the Illegal Trade list or an owne
 * You can trade a player for the “Rights too” a pick
 * You can trade a player to clear cap space (Trade a player for nothing)
 * You can trade for a AA player even if you have a full AA already. They cannot be used or call up but they can have a (+) spot on your roster until the next season
+* You can trade for a AAA player and not require them to pass through waivers again
 
 
 ### Illegal Trades
