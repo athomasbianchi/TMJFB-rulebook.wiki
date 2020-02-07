@@ -11,6 +11,8 @@
 
 ## 2019
 * **Proposals Passed**
+  * Allow players with @ symbol within their first 3 pre-arb years to freely pass waivers into AAA
+    * After the first 3 pre-arb years they must pass through waivers
 
 * **Proposals Denied**
 
