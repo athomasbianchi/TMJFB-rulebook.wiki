@@ -9,9 +9,16 @@
 
 ***
 
+## 2019
+* **Proposals Passed**
+
+* **Proposals Denied**
+
+***
+
 ## 2018 
 * **Proposals Passed**
-  * Arbitration Passed
+  * Arbitration 
 
 * **Proposals Denied**
   * Points for hold
