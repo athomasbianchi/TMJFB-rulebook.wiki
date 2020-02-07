@@ -13,8 +13,18 @@
 * **Proposals Passed**
   * Allow players with @ symbol within their first 3 pre-arb years to freely pass waivers into AAA
     * After the first 3 pre-arb years they must pass through waivers
+  * Allow players with @ symbol within their first 3 pre-arb years to freely be cut
+    * They will come off the books the next offseason
+  * Owners can no longer do any of the following deals without specifying the details
+    * First unused pick in the draft
+    * Players to be named later
+    * Future considerations
 
 * **Proposals Denied**
+  * Contract Buyouts
+  * Trading Cut Cap
+  * Waiver Attachments (picks)
+  * FA Bidding Process
 
 ***
 
