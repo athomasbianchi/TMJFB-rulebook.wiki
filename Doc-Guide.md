@@ -3,6 +3,18 @@
 ### General
 * This should be the only Tab that requires input from owners during the season
 
+### Possible Transactions
+Trans Type | Explanation 
+-----------|-------------
+Sign | Used when signing a new FA player
+Promote | Used when moving a player up to MLB team
+Demote | Used when moving a player down to AA or AAA
+Cut | Used when Cutting a player
+DL | Used when placing a player on the DL
+Returning DL | Used when player is returning from the DL
+DL Swap | Used when an owner wants to swap who is on the DL
+Trade | Used for all trades.
+
 ### DL Example
 1. When a player goes on the DL here is an example of how to put that transaction in the doc
 ![image](https://user-images.githubusercontent.com/60477436/74043225-f9050800-4996-11ea-9f1a-7d21368115e1.png)
