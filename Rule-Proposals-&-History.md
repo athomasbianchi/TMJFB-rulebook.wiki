@@ -7,6 +7,10 @@
   * Winner gets the rights to the #1 Overall pick in the upcoming draft
 * Alterations to arbitration to tell the owner of the team who won the bid.
 
+* **Proposals Passed**
+
+* **Proposals Denied**
+
 ***
 
 ## 2019
