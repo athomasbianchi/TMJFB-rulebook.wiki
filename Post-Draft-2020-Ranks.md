@@ -1,9 +1,9 @@
 # 12. Young Bucks
 
-Current Grade: D
-Draft Grade: C
-Future Grade: A-
-Chance of Winning: 5%
+* Current Grade: D
+* Draft Grade: C
+* Future Grade: A-
+* Chance of Winning: 5%
 
 It was an interesting draft strategy that we have never seen before in this day and age. A few teams attempted to do something similar but only Tom went fully all in with it. The current team has a few guys that will be great trade bait down the road and i think that was toms strategy for obtaining a better future. I did feel that there were a few really good deals that tom should have gotten into and was radio silent. Perhaps he had his targets and just went for them. I could be wrong but i had this feeling that the market was so bizare this time around that some teams had to adjust mid-draft. Tom i feel got stuck in the middle at one point but ultimitely let his original strategy win the day.
 
@@ -13,10 +13,10 @@ I think Tom may end up the smartest guy in the room however. After reviewing all
 
 # 11. Det Nit Tide
 
-Current Grade: B-
-Draft Grade: B+
-Future Grade: B
-Chance of Winning: 25%
+* Current Grade: B-
+* Draft Grade: B+
+* Future Grade: B
+* Chance of Winning: 25%
 
 I thought Jon had a classic Jon draft and got a lot of good talent this season by doing so. He also spent some money in the minor leagues which im not sure has ever happened before? Though there is a "misfit toy" feel about this team in a way i will say that they do have decent SP depth. No studs but no major sinkhole should allow Jon to play the matchups this year maybe better then anyone else? Boy is donaldson on a great deal...these types of deals make me think Jon may be onto something this season.
 
@@ -26,10 +26,10 @@ All in all i dont think this is the year but i do see exactly what Jon was going
 
 # 10. Dip City Thunder
 
-Current Grade: B
-Draft Grade: C
-Future Grade: D
-Chance of Winning: 30%
+* Current Grade: B
+* Draft Grade: C
+* Future Grade: D
+* Chance of Winning: 30%
 
 Probably were not expecting this ranking but here we are. Dip City has been known to go heavy into the 1 year guys and restock the next season. So far it has worked out very well but this might be the season it doesnt. Dont get me wrong....his percent chance of winning is higher then the next few teams ranked, but right now this team boils down to 4 superstar hitters and a bunch of role players.
 
@@ -39,10 +39,10 @@ Future wise seany isnt fairing much better sadly but there is hope that maybe so
 
 # 9. WC Spartans
 
-Current Grade: B-
-Draft Grade: C+
-Future Grade: C+
-Chance of Winning: 20%
+* Current Grade: B-
+* Draft Grade: C+
+* Future Grade: C+
+* Chance of Winning: 20%
 
 I believe that WC got really unlucky in this years draft. Chad had a clear strategy of getting some of the top names in the league to support his role players and thats exactly what happened. However, little did any of us know that the market would all of a sudden come to a halt after the top 3 players were selected. Problem here being that Chad had already spent all his money on those top 2 players.
 
@@ -52,10 +52,10 @@ The future is all in his MLB team right now with guys like Robles and Soto. I th
 
 # 8. Cheating Raiders
 
-Current Grade: B
-Draft Grade: B+
-Future Grade: A
-Chance of Winning: 20%
+* Current Grade: B
+* Draft Grade: B+
+* Future Grade: A
+* Chance of Winning: 20%
 
 The Raiders were a team stuck in the middle and played the waiting game like the Seany and Tom's of the draft but i feel like they walked away with a half decent MLB team and a really good prospect haul. Now you can say that this continues to put them in the middle again but this time it has a different vibe because the future was the focus. 
 
@@ -65,10 +65,10 @@ This is my team so i love my minor leaguers as all teams should but in this draf
 
 # 7. Midtown Jags
 
-Current Grade: B
-Draft Grade: B+
-Future Grade: A
-Chance of Winning: 25%
+* Current Grade: B
+* Draft Grade: B+
+* Future Grade: A
+* Chance of Winning: 25%
 
 Dont look now league but the Midtown Jags are slowly making a push toward being a top team in the league. This will be one of the most underrated hitting lineup in the league this year. Ozuna, Marte additions for both under 8 dollars feel like great additions. The youth is going to make an impact this season and depending on how they play this could be a playoff or at the very least a strong NIT team.
 
@@ -78,10 +78,10 @@ Future grade i still think Midtown is #1 with Robert and Hiura now coming up. Bo
 
 # 6. Springfield
 
-Current Grade: B+
-Draft Grade: A
-Future Grade: B
-Chance of Winning: 35%
+* Current Grade: B+
+* Draft Grade: A
+* Future Grade: B
+* Chance of Winning: 35%
 
 I really like the hitting on Springfields team. I feel like each of them came on a deal and there are no holes at any position. This also has the land of "misfit toys" feel but safer? Better? Its hard to describe why i like the hitting so lets just say they should hold their own with no problems.
 
@@ -91,10 +91,10 @@ There is a small amount of "magic bean" feel to some of these prospects because 
 
 # 5. Structure Fire
 
-Current Grade: A-
-Draft Grade: B
-Future Grade: B+
-Chance of Winning: 40%
+* Current Grade: A-
+* Draft Grade: B
+* Future Grade: B+
+* Chance of Winning: 40%
 
 Noah Noah Noah....and Civale, but Noah. That is a major blow to a team that didnt start with a lot of SP depth to begin with. I also really fear everything about Snell and his ability to stay healthy. As of this moment Luzardo is going to have to be a near stud (way earlier then he should) for this SP rotation to come together.
 
@@ -104,10 +104,10 @@ The future is still bright even though the top prospects are fading away a bit. 
 
 # 4. Country Strong
 
-Current Grade: A-
-Draft Grade: A
-Future Grade: A
-Chance of Winning: 45%
+* Current Grade: A-
+* Draft Grade: A
+* Future Grade: A
+* Chance of Winning: 45%
 
 Took a hit with Sale but that seems to be lessened after seeing Noah going down. With some bad luck on Sale there is good luck with Verlander getting this time off to get healthy. I think country strong could easily have some sneaky good pitching as long as they remain healthy. The short season dramatically will help the Luke Weavers, Kellers of the world. The scary thing will be what happens if Mckay and Keller are not part of the rotation
 
@@ -117,10 +117,10 @@ Future is super bright here for Country Strong. Weist returns nearly everyone mi
 
 # 3. Orlando Renegades
 
-Current Grade: A
-Draft Grade: B
-Future Grade: C
-Chance of Winning: 50%
+* Current Grade: A
+* Draft Grade: B
+* Future Grade: C
+* Chance of Winning: 50%
 
 Im all in. That had to be the mindset going into this season and it appears that it was. Most of the damage was done prior to the draft snagging up LeMahieu and Correa but Orlando plans on winning this on the backs of their offense. Rather then going and signing another big name pitcher they put it all in Rendon and Springer. Its not normally what they do but with todays SP it seems to be wise.
 
@@ -130,10 +130,10 @@ We point out that the minor leaguers are definitely a pile of magic beans but th
 
 # 2. RynoWorld
 
-Current Grade: A
-Draft Grade: C+
-Future Grade: B
-Chance of Winning: 50%
+* Current Grade: A
+* Draft Grade: C+
+* Future Grade: B
+* Chance of Winning: 50%
 
 Ryan had a choice in this draft. Do i sign Paxton and take the risk or do i sign better depth at the SP spot. He signed Paxton and it sure seems like that is going to work out in the end. I think if Ryan had the power of hindesite he probably wouldnt have given Muncy as much money and addressed the depth issue. The good side of Rynoworld is he has superstars all throughout this roster. Its hard to ignore the star power here.
 
@@ -143,10 +143,10 @@ The future still looks bright for Rynoworld. There are way to many catchers on t
 
 # 1. Bayou Shooters
 
-Current Grade: A
-Draft Grade: B
-Future Grade: A
-Chance of Winning: 55%
+* Current Grade: A
+* Draft Grade: B
+* Future Grade: A
+* Chance of Winning: 55%
 
 The best team coming into the Draft remains at the top. There were a few moves i question but im not sure it will really matter? Cesar Hernandez is a sticking point for me when you have so much cap left it seems odd not to go more on a whit type guy. I could also try to nit-pick and mention the SP depth might be an issue if anyone were to go down this season there could be a real issue.
 
