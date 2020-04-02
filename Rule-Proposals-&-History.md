@@ -1,16 +1,14 @@
 ## 2020 
-**Proposed Rule Changes**
-* Allow teams to auctions players directly into AAA
-* Expansion of the Roster size (23 MLB, 10 or 12 AAA)
-  * Re-Clarify / Update the playoff roster rules
-* Expand to have a "CBI" finals for the bottom 4 teams.
-  * Winner gets the rights to the #1 Overall pick in the upcoming draft
-* Alterations to arbitration to tell the owner of the team who won the bid.
-* Abolish "Rights to" picks.
 
 * **Proposals Passed**
+  * Expansion of the Roster size to 23 MLB
+  * Expand to have a "CBI" finals for the bottom 4 teams.
+    * Winner gets the rights to the #1 Overall pick in the upcoming draft
 
 * **Proposals Denied**
+  * Allow teams to auctions players directly into AAA
+  * Alterations to arbitration to tell the owner of the team who won the bid.
+  * Abolish "Rights to" picks.
 
 ***
 
