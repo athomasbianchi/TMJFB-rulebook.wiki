@@ -10,7 +10,7 @@ Not the sexiest pick ive ever seen but this could be a massive steal at 2 dollar
 
 ### Most Interesting Prospect: Nick Madrigal
 
-Has to be Madrigal. Super hitting ability with no power whatsoever. This guy is rather going to be the next altuve hitting 3.20 with 10 homeruns a year or he will totally flop and be a AAA guy his whole life. I really cant tel which way he is going to go which makes him very interesting to me.
+Has to be Madrigal. Super hitting ability with no power whatsoever. This guy is rather going to be the next altuve hitting 3.20 with 10 homeruns a year or he will totally flop and be a AAA guy his whole life. I really cant tell which way he is going to go which makes him very interesting to me.
 
 # Young Bucks
 
