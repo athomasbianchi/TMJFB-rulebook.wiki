@@ -1,12 +1,26 @@
+# West Coast
+
+### Most Hated Auction Win: Christian Yelich (2 Years 24.50)
+
+Even before the market went bust i still wasnt a major fan of this signing. Yelich is a stud and will likely be a top 10 player again but he is coming off an injury. Granted he will have time to heel more now, but something about this i wasnt a super fan of. Now insert the market. JD Martinez who id put right next to Yelich went for 12.
+
+### Most Liked Auction Win: Yuli Gurriel (1 year 2.00)
+
+Not the sexiest pick ive ever seen but this could be a massive steal at 2 dollars. With duel eligibility at 1b/3b this could be a moment we all regretted not putting more stock into Yuli. People will obviously call out the sign stealing but if you believe it wasnt a huge thing in 2019 then why would we shy from Yuli? I personally think it was great
+
+### Most Interesting Prospect: Nick Madrigal
+
+Has to be Madrigal. Super hitting ability with no power whatsoever. This guy is rather going to be the next altuve hitting 3.20 with 10 homeruns a year or he will totally flop and be a AAA guy his whole life. I really cant tel which way he is going to go which makes him very interesting to me.
+
 # Young Bucks
 
 ### Most Hated Auction Win: Jose Urquidy (3yrs 3.15)
 
-You have to love the potential based on what he did especially in the playoffs. I dont like the idea of investing that much into such a small sample size. I think he could pan out to be worth the 3.15 but could just as easily pitch his way into the bullpen.
+You have to love the potential based on what he did especially in the playoffs. I dont like the idea of investing that much into such a small sample size. I think he could pan out to be worth the 3.15 but could just as easily pitch his way into the bullpen. I dont reall hate Urquidy is just seems like a big investment.
 
 ### Most Loved Auction Win: Carlos Carrasco (1yr 5.10)
 
-Because why wouldnt you pay him that. He made 29 bones last year and didnt have a physical injury necessarily. Fatigue could be an issue in theory but this was a steal.
+Because why wouldnt you pay him that. He made 29 bones last year and didnt have a physical injury necessarily. Fatigue could be an issue in theory but this was a steal. This is also a super easy to move contract on a guy that could be a top 10 arm in the league. If hes not then what does it matter to Tom?
 
 ### Most Interesting Prospect: Deivi Garcia
 
@@ -16,35 +30,35 @@ Im going to avoid the obvious here and go with Deivi Garcia. If you dont know he
 
 ### Most Hated Auction Win: Eugenio Suarez (1 yr 5.90)
 
-This wont be for the reason youre thinking. I hated this auction win because it was only a 1 year deal. I think if Suarez doesnt get hurt he goes for 8-10 bones after hitting nearly 50 homers at age 26. Getting him for this price should have gotten another year at least id think.
+This wont be for the reason youre thinking. I hated this auction win because it was only a 1 year deal. I think if Suarez doesnt get hurt he goes for 8-10 bones after hitting nearly 50 homers at age 26. Getting him for this price should have gotten another year at least id think. This had a great deal written all over it but now its just a good deal.
 
 ### Most Loved Auction Win: Trevor Story (2yrs 12.75)
 
-It was a weird market to say the least but to get the best SS and not only that but one that will play in Colorado for just under 13 is a steal for me. If this was last years market hes getting easily 18 bones so i loved this win here.
+It was a weird market to say the least but to get the best SS and not only that but one that will play in Colorado for just under 13 is a steal for me. If this was last years market hes getting easily 18 bones so i loved this win here. Snagging this opportunity for 2 years was the right play.
 
 ### Most Interesting Prospect: Cristian Pache
 
-Everything you read about his tools are that he plays great defense and that will keep him in the majors for a long time. The stats are showing differently. So which is it going to be from Pache...the tools or the results? If its the results we have a hit, but if its the tool its a waste.
+Everything you read about his tools are that he plays great defense and that will keep him in the majors for a long time. That doesnt really lead to a major fantasy impact player. However, The stats are showing a fantasy impact player. So which is it going to be from Pache...the tools or the results? If its the results we have a hit, but if its the tool its a waste of time.
 
 # Country Strong
 
 ### Most Hated Auction Win: Joe Musgrove (3 years 2.50)
 
-Probably nit-picking but i just seemed to have lost faith in Musgrove in general. He always has this potential but it never really seems to come to light. Add that to playing for the Pirates and he might only win 6 games a year. I learned a lot from having Archer last year and its going to be frustrating having him.
+Probably nit-picking but i just seem to have lost faith in Musgrove in general. He always has this potential but it never really seems to come to light. Add that to playing for the Pirates and he might only win 6 games a year. I learned a lot from having Archer last year and its going to be frustrating having him. Maybe he puts it all together because hes invested in now.
  
 ### Most Loved Auction Win: Jose Ramirez (3 years 11.25)
 
-This may be my favorite pick of the entire draft. There is a few bonus risks with Jose because he really was unstartable to begin the year but being a previous owner and knowing what he can and should do 11 bones is a steal. Even if he gets back 80% of what he was he still would be worth it at that price tag.
+This may be my favorite pick of the entire draft. There is a few risks with Jose because he really was unstartable to begin the year but being a previous owner and knowing what he can and should do 11 bones is a steal. Even if he gets back 80% of what he was he still would be worth it at that price tag.
 
 ### Most Interesting Prospect: CJ Abrams
 
-There were a lot to pick from but Abrams is the most interesting and unknown. The one camp sees a stick like man whos best comp is dee gordon. The other camp sees a stick like man who can end up looking like tatis with a dee gordon floor. Its hard to say what will happen but for the record im in the dee gordon ceiling camp :D .
+There were a lot of dudes to pick from but Abrams is the most interesting and unknown. The one camp sees a stick like man whos best comp is dee gordon. The other camp sees a stick like man who can end up looking like tatis with a dee gordon floor. Its hard to say what will happen but for the record im in the dee gordon ceiling camp :D .
 
 # Dip City Thunder
 
 ### Most Hated Auction Win: Kenta Maeda (1 year 4.55)
 
-Dont get wrong i know there is potential with Kenta going back to the rotation but was taking a 5 dollar risk on a pitcher really what this team needed? Maeda hasnt started in a long time and as i recall he pitched him way into the bullpen to begin with. Some will like this pick but i dont think it fits this team at all.
+Dont get wrong i know there is potential with Kenta going back to the rotation but was taking a 5 dollar risk on a pitcher really what this team needed? Maeda hasnt started in a long time and as i recall he pitched him way into the bullpen to begin with. Some will like this pick but i dont think it fits this team at all....especially for 5 bones....That's Big Mac and Fries money.
 
 ### Most Loved Auction Win: David Dahl (2 years 2.29)
 
@@ -58,7 +72,7 @@ This guy nearly won 20 games last year. Yeah he played for the yankees and yeah 
 
 ### Most Hated Auction Win: Oscar Mercado (3 years 1.31)
 
-To be fair there was not a lot to pick from here and i dont doubt this is technically a good contract for a high upside guy. Where i struggle with this pick is this money should have been used to not own essentially 4 dollar pitchers that will need to contribute weekly. 
+To be fair there was not a lot to pick from here and i dont doubt this is technically a good contract for a high upside guy. Where i struggle with this pick is this money should have been used to not own essentially 4 dollar pitchers that will need to contribute weekly. OF 4-5 is something to put money into but maybe its better spent for the all in.
 
 ### Most Loved Auction Win: Wade Davis (1 year 1 dollar)
 
@@ -66,27 +80,27 @@ Call me crazy but i thought this was a steal at the end of the draft. Colorado h
 
 ### Most Interesting Prospect: Kumar Rocker
 
-Most definitely a hype pick all the way. Would be a stretch to call him the Jasson of pitching with the hype around him? I foresee a hunter greene like career but if this guy is remotely what they say he will be then this could be a huge early pick. Will be end on jeffs team i doubt it, but he is by far more interesting then even Hancock (who is projected #1 if there is a draft)
+Most definitely a hype pick all the way. Would it be a stretch to call him the Jasson of pitching with the hype around him? I foresee a hunter greene like career but if this guy is remotely what they say he will be then this could be a huge early pick. Will he end on jeffs team i doubt it, but he is by far more interesting then even Hancock (who is projected #1 if there is a draft)
 
 # The Cheating Raiders
 
 ### Most Hated Auction Win: Masahiro Tanaka (1 year 6.50)
 
-We just doesnt feel like hes worth 6.50 given some of the contracts this year. Its like i paid 2019 prices for an above average guy who recently had a major Covid-19 scare apparently. He also doesnt have that mass upside that the raiders should be looking for to spark interest from other teams.
+He just doesnt feel like hes worth 6.50 given some of the contracts this year. Its like i paid 2019 prices for an above average guy who recently had a major Covid-19 scare apparently. He also doesnt have that mass upside that the raiders should be looking for to spark interest from other teams.
 
 ### Most Loved Auction Win: Josh Bell (4 years 4.75)
 
-This might be the only time i go sabremetrics in this post. But everyone talks about what a terrible second half bell had compared to the first. Bells Babip was lower then average and his exit velocity was the exact same. Also your telling me he had a bad half and still put up 600 points? 5 dollars? Where is that meme...shut up and take my money.
+This might be the only time i go sabremetrics in this post. But everyone talks about what a terrible second half bell had compared to the first. Bells Babip was lower then average and his exit velocity was the exact same between both halves. Also your telling me he had a bad half and still put up 600 points? 5 dollars? Where is that meme...shut up and take my money.
 
 ### Most Interesting Prospect: Jarred Kelenic
 
-Kelenic is treated as a superstar in the Raiders minor leaguer. He is a bit of a youtuber and ive watched more then i like to admit. This kid is rather going to be a consistent top 10 player or just another name that used to be highly regarded. Who knows really but the thought of him being the next yelich keeps me watching youtube.
+Kelenic is treated as a superstar in the Raiders minor leagues. He is a bit of a youtuber and ive watched more then i like to admit. This kid is rather going to be a consistent top 20 player or just another name that used to be highly regarded. Who knows really but the thought of him being the next yelich keeps me watching youtube.
 
 # Bayou Shooters
 
 ### Most Hated Auction Win: Cesar Hernandez (1 year 1 dollar)
 
-There is nothing wrong with Cesar at this price. Plain and simple id say he maybe deserves a little more then a dollar but its not really what Bayou wanted at this spot. The raiders of the league take Hernandez's and hope somehow they turn into Altuve. The Bayou's of the league should be taking the Altuves of the league while wondering why anyone would take Hernandez.
+There is nothing wrong with Cesar at this price. Plain and simple id say he maybe deserves a little more then a dollar but its not really what Bayou wanted at this spot. The raiders of the league take Hernandez's and hope somehow they turn into Altuve. The Bayou's of the league should be taking the Altuve's of the league while wondering why anyone would take Hernandez.
 
 ### Most Loved Auction Win: Edwin Encarnacion (1 year 1 dollar)
 
@@ -100,7 +114,7 @@ This kid is like a big goofball looking guy. Ha. However i get this weird kersha
 
 ### Most Hated Auction Win: Max Muncy (3 years 8.75)
 
-Look i get it. Part of this is position elig, and some of this is he was the 4th guy named, but man im sitting here imagining a team with Jose Abreu/Josh Bell/Edwin at first base and another 4-5 dollar pitcher on the bench. Muncy continues to be one of my favorite real life players after showing up bumgarner is that game with San Fran, but man id love to see him on someone elses team right now. 
+Look i get it. Part of this is position elig, and some of this is he was the 4th guy named, but man im sitting here imagining a team with Jose Abreu/Josh Bell/Edwin at first base and another 4-5 dollar pitcher on the bench. Muncy continues to be one of my favorite real life players after showing up bumgarner in that game with San Fran, but man id love to see him on someone elses team right now. 
 
 ### Most Loved Auction Win: James Paxton (3 years 4 Dollars)
 
@@ -108,7 +122,7 @@ Where does one smash that like button on a post in here? Now i dont love the yea
 
 ### Most Interesting Prospect: Michael Kopech
 
-What do we have in Michael Kopech. Hes like someone promising me a steak dinner during Covid-19. Im rather going to show up and have the best meal of my life, or its going to be some impossible whopper tofu steak. This guy is rather rather going to end his career with injuries or be awesome and i cant wait to find out. The hype is real and man i could use a steak.
+What do we have in Michael Kopech. Hes like someone promising me a steak dinner during Covid-19. Im rather going to show up and have the best meal of my life, or its going to be some impossible whopper tofu steak. This guy is rather going to end his career with injuries or be awesome and i cant wait to find out. The hype is real and man i could use a steak.
 
 # Structure Fire
 
@@ -122,7 +136,7 @@ I wanted to put Whit Merrified here so badly but i cant ignore this contract. Iv
 
 ### Most Interesting Prospect: Austin Hays
 
-This guy....Man...this guy. He was once a...should i pay for you?. After falling into the void he is now creeping his way back up. There is no real reason not to play in in Baltimore and he still has whatever potential they saw before. To me is very intersting and plays in a good park.
+This guy....Man...this guy. He was once a...should i pay for you?. After falling into the void he is now creeping his way back up. There is no real reason not to play him in Baltimore and he still has whatever potential they saw before. To me is very interesting and plays in a good park. Put up for shut up year.
 
 # Nit Tide
 
@@ -132,17 +146,17 @@ Hate is a strong word maybe i should change it because i dont hate this pick nor
 
 ### Most Loved Auction Win: Dakota Hudson (5 years 1.75)
 
-I wanted so badly to put donaldson, but you know what this Hudson pick was really good. He doesnt have the strikeout potential and all that which lowered his price tag, but when pitching depth is so hard to come by this is going to be an amazing pick. He will always be worth at least a 1.75 price tag so anything above that is pure profit. Great pick, great price.
+I wanted so badly to put donaldson, but you know what this Hudson pick was really good. He doesnt have the strikeout potential which lowered his price tag, but when pitching depth is so hard to come by this is going to be an amazing pick. He will always be worth at least a 1.75 price tag so anything above that is pure profit. Great pick, great price.
 
 ### Most Interesting Prospect: Spencer Torkelson
 
-Nope its not Gore anymore. Torkelson is the first player to get money and not actually be drafted....i personally love it because next year at this point he will be in the top 25 for sure....which is usually worth a dollar. The weird thing will be in they dont have a draft? what happens then? I love the pick and im curious to see where this turns out and if this becomes the new normal.
+Nope its not Gore anymore. Torkelson is the first player to get money and not actually be drafted....i personally love it because next year at this point he will be in the top 25 for sure....which is usually worth a dollar. The weird thing will be if they dont have a draft? what happens then? I love the pick and im curious to see where this turns out and if this becomes the new normal. Ill have to wait 5 years to know probably.
 
 # MidTown Jags
 
 ### Most Hated Auction Win: JA Happ (1 year 3.25)
 
-This why by far the hardest team to find a move i "hated" and i dont really hate this one. However the price tag for a part time starter is high. I could see Happ up and retiring before the season starts and at 3.25 that money could have probably been better invested into someone else? Im not sure but we will see.
+This was by far the hardest team to find a move i "hated" and i dont really hate this one. However the price tag for a part time starter is high. I could see Happ up and retiring before the season starts and at 3.25 that money could have probably been better invested into someone else? Im not sure but we will see.
 
 ### Most Loved Auction Win: Starling Marte (3 years 7.50)
 
