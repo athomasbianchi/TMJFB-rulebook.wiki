@@ -16,7 +16,7 @@ Has to be Madrigal. Super hitting ability with no power whatsoever. This guy is 
 
 ### Most Hated Auction Win: Jose Urquidy (3yrs 3.15)
 
-You have to love the potential based on what he did especially in the playoffs. I dont like the idea of investing that much into such a small sample size. I think he could pan out to be worth the 3.15 but could just as easily pitch his way into the bullpen. I dont reall hate Urquidy is just seems like a big investment.
+You have to love the potential based on what he did especially in the playoffs. I dont like the idea of investing that much into such a small sample size. I think he could pan out to be worth the 3.15 but could just as easily pitch his way into the bullpen. I dont really hate Urquidy is just seems like a big investment when even higher regarded prospects make 2 dollars less.
 
 ### Most Loved Auction Win: Carlos Carrasco (1yr 5.10)
 
