@@ -1,7 +1,7 @@
 Bonus Content for Tom
 
 Last year in 2020 we had such a long time to wait for the season i wrote a lot of predictions. Lets see how good or bad they really were.
-First lets start with the Auction Likes and Dislikes
+First lets start with the Auction Likes and Dislikes. These were team by team basis so my choices then were a little limited but here is how i did
 
 ## I nailed these fools
 * Most Hated Auction Win: Christian Yelich (2 Years 24.50)
