@@ -34,7 +34,7 @@ Orlando is coming in with a Yuge amount of draft picks. None of them fall in the
 * **My top Prospect for you:** Ryan MountCastle
 * **The “I don’t believe you” Prospect:** Jeter Downs
 * **Number of MLB Top 100 players:**  4
-* **Graduates:** No obvious ones
+* **Graduates:** No huge names
 * **Strategy:** Wildcard
 
 ###  Quick Analysis: 
