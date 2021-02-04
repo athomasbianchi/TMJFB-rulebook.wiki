@@ -45,52 +45,17 @@ First lets start with the Auction Likes and Dislikes
 
 My Post 2020 draft ranks were as follows
 
-12. YoungBucks 
-* Actual Finish: 12      
-* Off by: 0
-
-11. Det Nit Tide - 
-* Actual Finish: 10    
-* Off by: 1 
-
-10. Dip City Thunder - 
-* Actual Finish: 5 
-* Off by: 5 
-
-9. WC Spartans - 
-* Actual Finish: 9       
-* Off by: 0 
-
-8. Cheating Raiders - 
-* Actual Finish: 1  
-* Off by: 7 
-
-7. Mid Town Jags - 
-* Actual Finish: 11    
-* Off by: 4 
-
-6. Springfield - 
-* Actual Finish: 2       
-* Off by: 4 
-
-5. Structure Fire - 
-* Actual Finish: 8    
-* Off by: 3 
-
-4. Country Strong - 
-* Actual Finish: 7    
-* Off by: 3 
-
-3. Orlando Renegades - 
-* Actual Finish: 3 
-* Off by: 0 
-
-2. RynoWorld  - 
-* Actual Finish: 4        
-* Off by: 2 
-
-1. Bayou Shooters - 
-* Actual Finish: 6    
-* Off by: 5 
+12. YoungBucks.......Actual Finish: 12......Off by: 0
+11. Det Nit Tide.....Actual Finish: 10......Off by: 1 
+10. Dip City Thunder.Actual Finish: 5.......Off by: 5 
+9. WC Spartans.......Actual Finish: 9.......Off by: 0 
+8. Cheating Raiders..Actual Finish: 1.......Off by: 7 
+7. Mid Town Jags.....Actual Finish: 11......Off by: 4 
+6. Springfield.......Actual Finish: 2.......Off by: 4 
+5. Structure Fire....Actual Finish: 8.......Off by: 3 
+4. Country Strong....Actual Finish: 7.......Off by: 3 
+3. Orlando Renegades.Actual Finish: 3.......Off by: 0 
+2. RynoWorld.........Actual Finish: 4.......Off by: 2 
+1. Bayou Shooters....Actual Finish: 6.......Off by: 5 
 
 
