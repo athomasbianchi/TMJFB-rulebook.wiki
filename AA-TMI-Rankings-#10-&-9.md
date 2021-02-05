@@ -22,12 +22,12 @@ There is rumors of a Noah Syndergaard and even Eduardo Rodriguez trade on the ho
 
 
 # 9) Rynoworld
-**MLB’s Top Prospect:** Casey Mize
-**My top Prospect for you:** Casey Mize
-**The “I don’t believe you” Prospect:** Michael Kopech
-**Number of MLB Top 100 players:**  4
-**Graduates:** Kyle Lewis
-**Strategy:** Catchers only.com 
+* **MLB’s Top Prospect:** Casey Mize
+* **My top Prospect for you:** Casey Mize
+* **The “I don’t believe you” Prospect:** Michael Kopech
+* **Number of MLB Top 100 players:**  4
+* **Graduates:** Kyle Lewis
+* **Strategy:** Catchers only.com 
 
 ### Quick Analysis
 I had a lot of trouble placing ryan on this list. He has a very top heavy AA which we will get into below. Last year he knew his team would be good and he went the tempting route of snagging up some actual MLB talent rather then investing in prospects. Sometimes that pays off “biggly” but other times it just ends up hurting you more than if you would have taken someone with upside. Ryan could easily be 6th on this list but my faith in a few of the top names is lowering….lets dig in.
