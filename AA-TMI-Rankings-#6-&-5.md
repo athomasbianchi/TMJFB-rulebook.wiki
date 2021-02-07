@@ -7,7 +7,7 @@
 * **Strategy:** I don’t know but I like it
 
 ### Quick Analysis
-Mid Town started by putting more emphasis on AA from the time he joined and I think its finally starting to payoff. It was a road that he knew would take a while to get through but that moment is happening. Not available on these ranks are Luis Robert and Keston Hiura (though Mil signed Kolton Wong for some reason). I believe the first wave of a big names went up already but the second is coming right behind. Not only that but there is a 2nd wave of good players that should follow that up.
+Mid Town started by putting more emphasis on AA from the time he joined and I think its finally starting to payoff. It was a road that he knew would take a while to get through but that moment is happening. Not available on these ranks are Luis Robert and Keston Hiura (though Mil signed Kolton Wong for some reason). I believe the first wave of a big names went up already but the second is coming right behind. Not only that but there is a 3rd wave of good players that should follow that up.
 
 ### Spaced out minor leagues
 Im not sure if this was done on purpose or not but its working out well especially now that Arb will scatter out his cap more then were used too. Roberts, Hiura, McMahon went last year, Bo,Tucker will likely go this year, then Grayson Rodriguez, Jazz Chisholm and hopefully Whitley go the next year. If this all works out then each of them would hit different stages of arb so vinnie wont get blasted all at once. Not only that but most of his roster will be filled with young cheap talent. The holes get filled in with mlb guys and boom you have a good team. 
